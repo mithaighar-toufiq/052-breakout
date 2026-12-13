@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#052 Breakout — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="6" width="11" height="6" fill="#f87171"/><rect x="18.5" y="6" width="11" height="6" fill="#facc15"/><rect x="32" y="6" width="11" height="6" fill="#4ade80"/><rect x="11" y="14" width="11" height="6" fill="#38bdf8"/><rect x="25" y="14" width="11" height="6" fill="#fb923c"/><circle cx="27" cy="30" r="4" fill="#f8fafc"/><rect x="14" y="40" width="22" height="5" rx="2.5" fill="#22d3ee"/></svg>
+<div><h1><span class="num">#052</span> Breakout</h1><small>Smash every brick. Catch the power-ups. Don't drop the ball.</small></div>
+<span class="badge">Intermediate</span></header>
+<main>
+<div class="hud">
+<div><b id="hScore">0</b><span>Score</span></div>
+<div><b id="hLives">3</b><span>Lives</span></div>
+<div><b id="hLevel">1</b><span>Level</span></div>
+<div><b id="hBricks">0</b><span>Bricks left</span></div>
+<div><b id="hHigh">0</b><span>High score</span></div>
+</div>
+<div class="wrap">
+<canvas id="game" width="720" height="520" aria-label="Breakout game canvas"></canvas>
+<div id="overlay"><h2 id="ovTitle">BREAKOUT</h2><p id="ovText">Move the paddle with your mouse, finger, or the Left/Right arrow keys. Launch the ball with Space or a tap. Clear all bricks to advance — later levels are faster with tougher bricks.</p>
+<button id="startBtn">Start game</button></div>
+</div>
+<div class="controls">
+<button id="pauseBtn" class="ghost">Pause</button>
+<button id="restartBtn" class="ghost">Restart</button>
+<button id="soundBtn" class="ghost">Sound: on</button>
+<label style="align-self:center;font-size:14px">Difficulty
+<select id="diff" style="padding:8px;background:#0b1120;color:#e2e8f0;border:1px solid #155e75;border-radius:5px">
+<option value="0.8">Easy</option><option value="1" selected>Normal</option><option value="1.3">Hard</option></select></label>
+</div>
+<div class="help"><strong>How to play</strong><br>
+<span class="key">Left</span> <span class="key">Right</span> or mouse / touch-drag moves the paddle · <span class="key">Space</span> launches the ball · <span class="key">P</span> pauses.<br>
+Brick colours are tougher the higher they sit (top rows take more hits on later levels). Some bricks drop power-ups — catch them with the paddle:
+<div class="legend">
+<span><i class="sw" style="background:#4ade80">W</i> Wide paddle</span>
+<span><i class="sw" style="background:#facc15">M</i> Multi-ball</span>
+<span><i class="sw" style="background:#f472b6">+</i> Extra life</span>
+<span><i class="sw" style="background:#38bdf8">S</i> Slow ball</span>
+</div></div>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
